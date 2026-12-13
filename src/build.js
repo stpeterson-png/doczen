@@ -87,9 +87,12 @@ export function build(root = process.cwd(), options = {}) {
       title,
       order: parsed.data.order !== undefined ? Number(parsed.data.order) : 999,
       description: parsed.data.description || '',
+      heading: parsed.data.heading || '',
       html: parsed.html,
       headings: parsed.headings,
       text: parsed.text,
+      hero: parsed.data.hero === 'true' || parsed.data.hero === true,
+      journey: parsed.data.journey === 'true' || parsed.data.journey === true,
       source,
     };
   });
@@ -123,6 +126,13 @@ export function build(root = process.cwd(), options = {}) {
       page: {
         title: page.title,
         html: page.html,
+        hero: page.hero,
+        journey: page.journey,
+        heading: page.heading,
+        links: {
+          install: href(page.url, 'guides/install.html'),
+          journey: href(page.url, 'journey.html'),
+        },
         description: page.description || firstParagraph(page.text),
       },
       nav,
