@@ -126,6 +126,14 @@ export function parseMarkdown(source) {
       continue;
     }
 
+    // Raw HTML block. Lets a page use a small widget without a plugin.
+    if (/^<[a-z][^>]*>/i.test(line)) {
+      const block = [];
+      while (i < lines.length && lines[i].trim()) block.push(lines[i++]);
+      html.push(block.join('\n'));
+      continue;
+    }
+
     if (LIST_ITEM.test(line)) {
       const ordered = /^\s*\d+\.\s+/.test(line);
       const items = [];
