@@ -37,6 +37,10 @@ Put `doczen.json` in the project root:
 }
 ```
 
+## Owner
+
+This project is owned and controlled by Sheron Prashanth. Contact: Sheronprashanth56@gmail.com
+
 ## Licence
 
 MIT. See [LICENSE](LICENSE). The project is inspired by Docz (MIT), but shares no code with it.
