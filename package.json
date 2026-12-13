@@ -11,6 +11,10 @@
     "start": "node bin/doczen.js serve"
   },
   "author": "Sheron Prashanth <Sheronprashanth56@gmail.com>",
+  "keywords": ["documentation", "docs", "static-site", "markdown", "mdx", "generator"],
+  "homepage": "https://doczen-docs-apg5cn.freebuff.site",
+  "repository": { "type": "git", "url": "git+https://github.com/stpeterson-png/doczen.git" },
+  "bugs": { "url": "https://github.com/stpeterson-png/doczen/issues" },
   "engines": { "node": ">=18" },
   "license": "MIT"
 }
