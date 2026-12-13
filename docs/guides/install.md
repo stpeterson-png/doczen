@@ -10,7 +10,7 @@ Doczen runs on Node.js 18 or newer. It has no runtime dependencies.
 Copy the `bin/` and `src/` folders, or install the package when it is on npm:
 
 ```bash
-npm install doczen
+npm install doczen-cli
 ```
 
 Then add the commands to `package.json`:
@@ -18,8 +18,8 @@ Then add the commands to `package.json`:
 ```json
 {
   "scripts": {
-    "docs:build": "doczen build",
-    "docs:dev": "doczen dev"
+    "docs:build": "doczen-cli build",
+    "docs:dev": "doczen-cli dev"
   }
 }
 ```

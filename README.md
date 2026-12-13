@@ -7,9 +7,8 @@ Doczen is a rebuild of [Docz](https://github.com/pedronauck/docz). The Docz proj
 ## Use
 
 ```bash
-npm install
-npm run build     # writes dist/
-npm run dev       # serves on http://localhost:3001 and rebuilds on change
+npx doczen-cli build   # writes dist/
+npx doczen-cli dev     # serves on http://localhost:3001 and rebuilds on change
 ```
 
 Node.js 18 or newer. No runtime dependencies.

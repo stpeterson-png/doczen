@@ -1,5 +1,5 @@
 {
-  "name": "doczen",
+  "name": "doczen-cli",
   "version": "0.1.0",
   "description": "A small, fast static documentation site generator. Rebuilt from the abandoned Docz project.",
   "type": "module",
