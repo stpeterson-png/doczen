@@ -1,0 +1,6 @@
+{
+  "title": "Doczen",
+  "description": "A small, fast documentation site generator. Write Markdown, get a fast docs site.",
+  "footer": "Doczen is MIT licensed. It is a rebuild of the abandoned Docz project.",
+  "accent": "#4f46e5"
+}
